@@ -1,6 +1,4 @@
-# Neel Patel
-
-**AI Engineer · Full-Stack Developer · SaaS & Automation**
+![Neel Patel · AI Engineer · SaaS & Automation](https://github.com/user-attachments/assets/184a4f50-6070-4817-aa28-6b10b2ea6045)
 
 I build and maintain AI-powered SaaS products, from the first database schema to the dashboards people use every day. I work across system design, backend engineering, user interfaces and production deployment.
 
@@ -19,6 +17,8 @@ My work includes turning project briefs into tasks, scheduling publishing campai
 | **Infrastructure** | Containerized deployments, reverse proxies and application monitoring |
 
 ## Technology stack
+
+![Python, FastAPI, PostgreSQL, Redis, TypeScript, React, Next.js, Node.js, Docker, Nginx, Git and Vite](https://skillicons.dev/icons?i=py,fastapi,postgres,redis,ts,react,nextjs,nodejs,docker,nginx,git,vite&theme=dark&perline=12)
 
 **Languages**  
 `Python` `TypeScript` `JavaScript` `SQL`
