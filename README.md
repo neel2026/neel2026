@@ -1,19 +1,49 @@
-# Neel Patel · AI Engineer
+# Neel Patel
 
-I build software that turns conversations and documents into work a team can review. My projects range from a voice ordering desk for textile wholesalers to tools that recover data when a website changes.
+**AI Engineer · Full-Stack Developer · SaaS & Automation**
 
-### Two projects to explore
+I build and maintain AI-powered SaaS products, from the first database schema to the dashboards people use every day. I work across system design, backend engineering, user interfaces and production deployment.
 
-**[Vyapaar AI](https://github.com/neel2026/vyapaar-ai) · Voice ordering**  
-A buyer asks for the same fabric as last time and requests a split delivery. Gemini Live handles the conversation, while the server checks pricing and stock. The owner can review the order, shortages and unpaid balance.  
-[Download the offline walkthrough from GitHub](https://github.com/neel2026/vyapaar-ai/blob/main/Vyapaar-walkthrough.html) · Next.js, TypeScript, SQLite
+My work includes turning project briefs into tasks, scheduling publishing campaigns and building location-based search reports. I’m especially interested in how AI fits into workflows where people need to review a result before acting on it.
 
-**[ScrapeHeal-Gemma](https://github.com/neel2026/ScrapeHeal-Gemma) · Data extraction**  
-When a site switches from a table to a grid, the old scraper can return zero rows. Gemma compares the page screenshot with its HTML and suggests new selectors. Beautiful Soup tests those selectors before the dashboard reports results.  
-Python, Gemma 4, Beautiful Soup, Streamlit
+## What I build
 
-### Production work
+| Area | Engineering work |
+| :--- | :--- |
+| **AI engineering** | LLM integrations, AI agents, retrieval-augmented generation (RAG) and multimodal applications |
+| **SaaS development** | Team dashboards, role-based access, campaign scheduling and performance reporting |
+| **Business automation** | Background jobs, document processing, review responses and recurring workflows |
+| **Backend engineering** | Asynchronous APIs, database optimization, caching and task queues |
+| **Data engineering** | Web scraping, OCR, structured data extraction and local search analytics |
+| **Voice AI** | Real-time voice agents, conversational workflows and speech integrations |
+| **Infrastructure** | Containerized deployments, reverse proxies and application monitoring |
 
-I build and maintain SaaS features for project management and local search, including task generation from briefs, scheduled publishing and location-based ranking reports. I work with Python, FastAPI, PostgreSQL, Redis, React and Docker.
+## Technology stack
+
+**Languages**  
+`Python` `TypeScript` `JavaScript` `SQL`
+
+**AI & conversation**  
+`OpenAI` `Gemini` `Gemma` `Rasa` `Agora`
+
+**Backend & data**  
+`FastAPI` `PostgreSQL` `Redis` `Node.js` `SQLite` `BeautifulSoup`
+
+**Frontend**  
+`React` `Next.js` `Vite` `Streamlit`
+
+**Infrastructure & tools**  
+`Docker` `Nginx` `Git` `Sentry`
+
+## How I approach engineering
+
+- Start with the manual workflow and identify where automation saves people time.
+- Use AI to interpret unstructured input and application code to enforce business rules.
+- Keep slow tasks out of the request path so the interface stays responsive.
+- Follow a feature into production, monitor failures and tune database and API performance.
+
+## Currently exploring
+
+Real-time voice agents, multi-agent workflows and ways to verify AI-generated results before they reach users.
 
 [Connect with me on LinkedIn](https://www.linkedin.com/in/neel-patel-894bb7232/) · Ahmedabad, India
