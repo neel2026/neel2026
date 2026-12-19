@@ -1,4 +1,4 @@
-<img width="4096" height="1024" alt="Gemini_Generated_Image_fb40b587372a862b" src="https://github.com/user-attachments/assets/29167ad3-cc2f-4279-a628-621d1c02f660" />
+<img width="2172" height="724" alt="Neel Patel AI Engineer Banner" src="https://github.com/user-attachments/assets/26eeaf70-b371-4202-be5e-cd36e61f166d" />
 
 
 I build and maintain AI-powered SaaS products, from the first database schema to the dashboards people use every day. I work across system design, backend engineering, user interfaces and production deployment.
