@@ -1,4 +1,5 @@
-![Neel Patel · AI Engineer · SaaS & Automation](https://github.com/user-attachments/assets/184a4f50-6070-4817-aa28-6b10b2ea6045)
+![Neel Patel · AI Engineer · SaaS & Automation](https://github.com/user-attachments/assets/184a4f50-6070-4817-aa28-6b10b2ea6045)<img width="4096" height="1024" alt="Gemini_Generated_Image_fb40b587372a862b" src="https://github.com/user-attachments/assets/29167ad3-cc2f-4279-a628-621d1c02f660" />
+
 
 I build and maintain AI-powered SaaS products, from the first database schema to the dashboards people use every day. I work across system design, backend engineering, user interfaces and production deployment.
 
