@@ -1,4 +1,4 @@
-<img width="2172" height="724" alt="Neel Patel AI Engineer Banner" src="https://github.com/user-attachments/assets/26eeaf70-b371-4202-be5e-cd36e61f166d" />
+<img width="2172" height="724" alt="Neel Patel AI Engineer Banner" src="assets/GitHub-Arctic.png" />
 
 
 I build and maintain AI-powered SaaS products, from the first database schema to the dashboards people use every day. I work across system design, backend engineering, user interfaces and production deployment.
